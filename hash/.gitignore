@@ -1,0 +1,11 @@
+# Исполняемые и объектные файлы
+hash
+hash_debug
+*.o
+
+# Временные и тестовые файлы
+test.txt
+*~
+.DS_Store
+.vscode/
+.idea/
