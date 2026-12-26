@@ -1,0 +1,13 @@
+# Исполняемые и объектные файлы
+cipher
+cipher_debug
+*.o
+
+# Временные и тестовые файлы
+*.bin
+plain.txt
+decrypted.txt
+*~
+.DS_Store
+.vscode/
+.idea/
